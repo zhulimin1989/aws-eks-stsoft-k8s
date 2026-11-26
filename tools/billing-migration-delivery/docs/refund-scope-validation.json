@@ -1,0 +1,201 @@
+{
+  "task": "BUG-REFUND-01",
+  "phase": "refund-owned-only; external delivery management",
+  "capturedAt": "2026-11-04T08:49:01.249794+00:00",
+  "inputHeads": {
+    "Billing": "1ce9895",
+    "Finance": "45b4d78",
+    "GitOps": "df4f3971"
+  },
+  "scope": "Local only; no environment migration, fresh environment database query, deployment or real refund",
+  "canonicalMigrationAndSchemaUnchanged": true,
+  "relocatedSqlArchivesUnchanged": 22,
+  "billingHasNoHistoryCatalog": true,
+  "billingUnit": {
+    "passed": 4775,
+    "skipped": 273
+  },
+  "externalDeliveryUnit": 44,
+  "finance": {
+    "unit": {
+      "tests": 871,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "integration": {
+      "tests": 287,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "helm": {
+    "status": "PASS",
+    "charts": 5,
+    "renderCases": 65,
+    "environmentWrites": 0
+  },
+  "historyCases": [
+    {
+      "historicalPublicScopes": 6,
+      "pages": 26,
+      "clockReads": 32
+    },
+    {
+      "profile": "nprod-beijing",
+      "includesIngress": true,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 30,
+      "hit": true,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "1cf0d384cbcc48cdd9737c4e9647e287bb544d7f31922cb84dad2eab0a68fb2b",
+      "allFunctions": true
+    },
+    {
+      "profile": "nprod-beijing",
+      "strictReentryRejected": true,
+      "preservedFunctions": 213
+    },
+    {
+      "profile": "nprod-beijing",
+      "includesIngress": true,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 30,
+      "hit": false,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "1cf0d384cbcc48cdd9737c4e9647e287bb544d7f31922cb84dad2eab0a68fb2b",
+      "allFunctions": true
+    },
+    {
+      "profile": "uat-shanghai",
+      "strictReentryRejected": true,
+      "preservedFunctions": 213
+    },
+    {
+      "profile": "uat-shanghai",
+      "includesIngress": true,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 30,
+      "hit": false,
+      "image": "postgres:16.13",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "b23aa9f5bd0f59ce35a7fb1cce0a5ecac2b2313f59d94baf4fc73a6d5b999826",
+      "allFunctions": true
+    },
+    {
+      "profile": "local-voucher-locked",
+      "strictReentryRejected": true,
+      "preservedFunctions": 210
+    },
+    {
+      "profile": "local-voucher-locked",
+      "includesIngress": false,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 18,
+      "hit": false,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "6ce0c47e864e8a6c819af5237e767d08a3c903b717e782eb33ae1a0eb673f16a",
+      "allFunctions": true
+    },
+    {
+      "profile": "local-voucher-expiry",
+      "strictReentryRejected": true,
+      "preservedFunctions": 210
+    },
+    {
+      "profile": "local-voucher-expiry",
+      "includesIngress": false,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 18,
+      "hit": false,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "d840464af8f9971dbaf551c5116cfc9cd4194a83b95b787bf31de7ba8a41aed6",
+      "allFunctions": true
+    }
+  ],
+  "allFunctionProofs": [
+    {
+      "actual": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-nprod-beijing-miss-actual-functions.json",
+      "reference": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-nprod-beijing-miss-reference-functions.json",
+      "count": 213,
+      "sha256": "3039a28e303c4d0cfbd1d9a1532b75f655ed99300d04c1527190cf03d14598fc"
+    },
+    {
+      "actual": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-uat-shanghai-miss-actual-functions.json",
+      "reference": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-uat-shanghai-miss-reference-functions.json",
+      "count": 213,
+      "sha256": "3039a28e303c4d0cfbd1d9a1532b75f655ed99300d04c1527190cf03d14598fc"
+    },
+    {
+      "actual": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-nprod-beijing-hit-actual-functions.json",
+      "reference": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-nprod-beijing-hit-reference-functions.json",
+      "count": 213,
+      "sha256": "3039a28e303c4d0cfbd1d9a1532b75f655ed99300d04c1527190cf03d14598fc"
+    },
+    {
+      "actual": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-local-voucher-locked-miss-actual-functions.json",
+      "reference": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-local-voucher-locked-miss-reference-functions.json",
+      "count": 210,
+      "sha256": "e073825c8abbfbe4409228a9cc771bb596fc0aa8e6c7e736ad02d9bbb9d1c6d5"
+    },
+    {
+      "actual": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-local-voucher-expiry-miss-actual-functions.json",
+      "reference": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-Qn9Ln7/billing-delivery-1793780961994-97957-local-voucher-expiry-miss-reference-functions.json",
+      "count": 210,
+      "sha256": "e073825c8abbfbe4409228a9cc771bb596fc0aa8e6c7e736ad02d9bbb9d1c6d5"
+    }
+  ],
+  "refundRegression": {
+    "baselineRef": "3d9e7f62137cfadeb5367ae25a9d3528dfda4bb5",
+    "upgrade": 40,
+    "preMigrationFixture": 1,
+    "publicExchange": 1,
+    "financialMatrix": 103,
+    "logs": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/tmp.iTS4tge28l"
+  },
+  "firstFailures": [
+    {
+      "log": "/tmp/refund-applied-history-full-first.log",
+      "result": "Latest test structure 102/103; missing optional static column in CREATE proof. Fixed in application snapshot, no foreign migration copied or executed by refund entry."
+    },
+    {
+      "log": "/tmp/refund-scope-external-nprod-first.log",
+      "result": "External refactor initially returned HISTORY_CHANGED before unresolved-attempt diagnostic. Reordered full read-only preflight ahead of source verification; no Prisma started."
+    }
+  ],
+  "logSha256": {
+    "/tmp/refund-scope-full-final.log": "4674a58283f1ec4f1dd8e5b49437af082dc53accdce8945bdda3fcab7ab494fc",
+    "/tmp/refund-scope-external-nprod-first.log": "9b49380d7a50fcd4bf782d9993281ec091dfbdefec8ecfe2c69b601d4430acd5",
+    "/tmp/refund-applied-history-full-first.log": "10bcf82497bbbb833ca239c52cfc3337dd5b3683c970551efdf07a0f1cfe50a4",
+    "/tmp/refund-scope-all-unit-final.log": "e54eab6e269b405a71a34dad16b8ad5d961ba15c278746413f98af35eb26c35d",
+    "/tmp/refund-scope-ops-unit-final.log": "12c2ce6364be0e9c01fe42aac99207ec5b068fde50251a9af68bfe2feede4379",
+    "/tmp/refund-scope-helm-current.log": "2d29471811f9efebb8d17da57b8bab91ac33d346f2ae1c9bff57457a1ad4a4f2",
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/tmp.iTS4tge28l/finance.log": "b263ab5598dc6d1f805a49e4fa3bf8278f5592f192e322e179ad1a38494b6abc",
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/tmp.iTS4tge28l/financial-matrix.log": "095662cf05a181750e8ae1811b4a4af5c65495c05be53d1d6f8e146e87c3e7f9",
+    "/tmp/refund-scope-root-typecheck.log": "a5426f11de19a42a1cc5b9d033b917c3a5fd8f3811422101d55ed9f027e08861",
+    "/tmp/refund-scope-root-build.log": "f0484ef02a65862fa61edb4108c7fb296131573a05ca15f2ffec59103ff87ce1",
+    "/tmp/refund-scope-root-openapi.log": "ccfe8c812707ea3fcade35c97b4308f0c0a8a59d7307a19d5648da3edbbb9ad0",
+    "/tmp/refund-scope-root-publisher.log": "920b95124795ddbefb8d5b588706545c7cf8e02618015af06ad10e655f385622",
+    "/tmp/refund-scope-root-freeze.log": "5328b3dfdc0a7c65c2a162a9f11f775bfdda6ac2fc8985f12b8fc5192945d46e"
+  }
+}

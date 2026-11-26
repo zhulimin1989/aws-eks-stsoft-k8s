@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "capturedAt": "2026-11-04T06:37:39+00:00",
+  "decision": "BLOCKED_NO_LEGAL_ORIGINAL_SOURCE_PROVEN",
+  "scope": "Available Git refs, reflogs, object store, advertised PR heads, local historical records and two read-only migration metadata queries; not a claim of absence in inaccessible external systems.",
+  "baselineHeads": {
+    "Billing": "0f9f00d20362e5650b9fbf4900d7fe7988ac5869",
+    "Finance": "e231107c365f5e704f7ee15b4d9adb11416ef8a0",
+    "GitOps": "13343e877412a40b3b7180ce3c385cfe09bfdca4"
+  },
+  "migration": {
+    "name": "20261030000100_billing_usage_ingress",
+    "path": "apps/api/prisma/migrations/20261030000100_billing_usage_ingress/migration.sql",
+    "sqlSha256": "750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408",
+    "sqlBytes": 3486,
+    "gitBlobSha1": "f7de70dea17dce2b9ba4538c80282b3f74573b8c"
+  },
+  "sourceCommits": [
+    {
+      "commit": "5cb2d2de83e88f43d341ea39cbe9c177e0060302",
+      "parent": "7ef787a657f028bc339bc178da4c612b69a6eedd",
+      "parentSubject": "merge: record uat promotion evidence",
+      "authorDate": "2026-10-30T18:08:32+08:00",
+      "committerDate": "2026-10-30T18:28:19+08:00",
+      "path": "apps/api/prisma/migrations/20261030000100_billing_usage_ingress/migration.sql",
+      "parentContainsPath": false,
+      "sqlSha256": "750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408",
+      "currentContainingRefs": [
+        "refs/remotes/origin/deploy/uat-kafka-supervisor",
+        "refs/remotes/origin/uat"
+      ]
+    },
+    {
+      "commit": "6ecec99bc796d673043639c7a21676b81020ce42",
+      "parent": "ccc8d46a25389a1942966106bfa6b63dbea92e93",
+      "parentSubject": "merge(billing): promote the v3 gross cash chain replay to test",
+      "authorDate": "2026-10-30T18:08:32+08:00",
+      "committerDate": "2026-10-30T18:34:24+08:00",
+      "path": "apps/api/prisma/migrations/20261030000100_billing_usage_ingress/migration.sql",
+      "parentContainsPath": false,
+      "sqlSha256": "750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408",
+      "currentContainingRefs": [
+        "refs/heads/test",
+        "refs/remotes/origin/test"
+      ]
+    }
+  ],
+  "sqlPathPatchId": "a4506aa0f01a0ee2a62288ca0b73e69084715ab8",
+  "wholeCommitPatchIds": {
+    "5cb2d2de83e88f43d341ea39cbe9c177e0060302": "f5685bd92c61704d7da173ce9023871501866f3d",
+    "6ecec99bc796d673043639c7a21676b81020ce42": "83da0ce5be57e9632eb7ae5395a54fd5ace575fd"
+  },
+  "blobIntroductionLog": [
+    "384c0b4ed9c0e9e42bb76b9aa75df48886ed7262 c93478825111edc85ee61b7201063571525ad503 2026-11-04T11:10:27+08:00 feat(billing): deliver immutable migration history with reviewed plans",
+    "",
+    ":000000 100644 0000000000000000000000000000000000000000 f7de70dea17dce2b9ba4538c80282b3f74573b8c A\tapps/api/prisma/history/750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408.sql",
+    "6ecec99bc796d673043639c7a21676b81020ce42 ccc8d46a25389a1942966106bfa6b63dbea92e93 2026-10-30T18:34:24+08:00 feat(billing): durable usage ingress and automatic accounting reconciliation",
+    "",
+    ":000000 100644 0000000000000000000000000000000000000000 f7de70dea17dce2b9ba4538c80282b3f74573b8c A\tapps/api/prisma/migrations/20261030000100_billing_usage_ingress/migration.sql",
+    "5cb2d2de83e88f43d341ea39cbe9c177e0060302 7ef787a657f028bc339bc178da4c612b69a6eedd 2026-10-30T18:28:19+08:00 feat(billing): durable usage ingress and automatic accounting reconciliation",
+    "",
+    ":000000 100644 0000000000000000000000000000000000000000 f7de70dea17dce2b9ba4538c80282b3f74573b8c A\tapps/api/prisma/migrations/20261030000100_billing_usage_ingress/migration.sql"
+  ],
+  "archiveIsNotOriginalSource": {
+    "commit": "384c0b4ed9c0e9e42bb76b9aa75df48886ed7262",
+    "path": "apps/api/prisma/history/750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408.sql",
+    "reason": "A later evidence archive in this refund feature cannot establish the original migration source."
+  },
+  "pullHeads": [
+    {
+      "ref": "refs/pull/1/head",
+      "commit": "8b9ab1e95cecdf473ab94f8c5b73d4fa79d6a28f",
+      "committerDate": "2026-06-04T19:48:16+08:00"
+    },
+    {
+      "ref": "refs/pull/2/head",
+      "commit": "0c838bc484db6f9cb002b045d91a688041d65359",
+      "committerDate": "2026-06-04T21:09:55+08:00"
+    },
+    {
+      "ref": "refs/pull/3/head",
+      "commit": "94cd2d65395391d8cf2bcc2f936074e967d6fefa",
+      "committerDate": "2026-06-04T21:41:23+08:00"
+    },
+    {
+      "ref": "refs/pull/4/head",
+      "commit": "3e794399c7fc3c8407388dd28a1abf2df04ec427",
+      "committerDate": "2026-06-05T09:09:41+08:00"
+    },
+    {
+      "ref": "refs/pull/5/head",
+      "commit": "d0d405c3443ab4792741bdddb5584a236c2ea683",
+      "committerDate": "2026-06-10T00:20:25+08:00"
+    },
+    {
+      "ref": "refs/pull/6/head",
+      "commit": "a734d47f403f130c10bbea1f4de30cff9f5126ed",
+      "committerDate": "2026-06-11T20:52:40+08:00"
+    },
+    {
+      "ref": "refs/pull/7/head",
+      "commit": "a734d47f403f130c10bbea1f4de30cff9f5126ed",
+      "committerDate": "2026-06-11T20:52:40+08:00"
+    },
+    {
+      "ref": "refs/pull/8/head",
+      "commit": "3ef031aa32280f00e624d81af630c48075011653",
+      "committerDate": "2026-06-15T16:23:32+08:00"
+    },
+    {
+      "ref": "refs/pull/9/head",
+      "commit": "a6124fabfa6f0fb26d602ba505de949a7b04c7e5",
+      "committerDate": "2026-06-16T19:58:25+08:00"
+    },
+    {
+      "ref": "refs/pull/10/head",
+      "commit": "622c078c0a52e965fa8ca193f2880b5ffa985275",
+      "committerDate": "2026-06-20T12:29:54+08:00"
+    },
+    {
+      "ref": "refs/pull/11/head",
+      "commit": "c38bea652b4a494b9f300b1dd8b1fa4d9cf21b0a",
+      "committerDate": "2026-06-20T12:57:03+08:00"
+    },
+    {
+      "ref": "refs/pull/12/head",
+      "commit": "0263e965072a6f054e5c0b6633ccb027915b74d7",
+      "committerDate": "2026-06-20T15:10:12+08:00"
+    },
+    {
+      "ref": "refs/pull/13/head",
+      "commit": "435c851fd6b98022d02ae0cfeb1f067719f0c682",
+      "committerDate": "2026-06-20T16:48:14+08:00"
+    },
+    {
+      "ref": "refs/pull/14/head",
+      "commit": "2e1532b28a3548bd599283e8e7940703feabd48f",
+      "committerDate": "2026-06-20T17:03:23+08:00"
+    },
+    {
+      "ref": "refs/pull/15/head",
+      "commit": "e0f86e73e2b708396a16fa36ed836cf94fe4294d",
+      "committerDate": "2026-06-22T12:59:40+08:00"
+    },
+    {
+      "ref": "refs/pull/16/head",
+      "commit": "341d022e306649726b43cb9ec1c1390fe389da84",
+      "committerDate": "2026-06-26T21:09:32+08:00"
+    },
+    {
+      "ref": "refs/pull/18/head",
+      "commit": "3939a71cec328b233e842773f8bfe70c5b331199",
+      "committerDate": "2026-06-30T15:11:50+08:00"
+    },
+    {
+      "ref": "refs/pull/19/head",
+      "commit": "c0ad179f6f7c236de827e214a9923517e0b0380d",
+      "committerDate": "2026-07-03T14:25:08+08:00"
+    },
+    {
+      "ref": "refs/pull/20/head",
+      "commit": "c2f1b5c5f4396faf5de33d0d47fcc5a18a3727b4",
+      "committerDate": "2026-07-12T11:17:14+08:00"
+    },
+    {
+      "ref": "refs/pull/21/head",
+      "commit": "87b3bc76c2500ea4eebb9eb075367e4be5392c78",
+      "committerDate": "2026-07-16T11:07:35+08:00"
+    },
+    {
+      "ref": "refs/pull/22/head",
+      "commit": "55f203cd2069546c121a82588bf8a0b1c1cb6dc7",
+      "committerDate": "2026-07-18T06:45:45+08:00"
+    },
+    {
+      "ref": "refs/pull/23/head",
+      "commit": "a97e85cc82122d783b92b6503314f9cfd9d49eef",
+      "committerDate": "2026-07-22T13:08:07+08:00"
+    },
+    {
+      "ref": "refs/pull/24/head",
+      "commit": "eade52aaf764d8ecc345ac153eb4d2ddcd8be062",
+      "committerDate": "2026-08-13T10:12:32+08:00"
+    },
+    {
+      "ref": "refs/pull/25/head",
+      "commit": "c01737f743f1e99ec221a08e6eb252c3d74d2f27",
+      "committerDate": "2026-08-16T00:02:24+08:00"
+    },
+    {
+      "ref": "refs/pull/26/head",
+      "commit": "dbdb5341117b123e30d56e2c5065d86c09fc5dc7",
+      "committerDate": "2026-08-16T16:16:41+08:00"
+    },
+    {
+      "ref": "refs/pull/27/head",
+      "commit": "a54d52fdf19d8551422dbd4b8a6776cb4cfe47be",
+      "committerDate": "2026-08-16T20:26:16+08:00"
+    },
+    {
+      "ref": "refs/pull/28/head",
+      "commit": "c2ede6ebe2ac0d6d59db11aad6fa9398ac51c379",
+      "committerDate": "2026-08-18T14:11:32+08:00"
+    },
+    {
+      "ref": "refs/pull/29/head",
+      "commit": "76dfaaa2012d4693c47e54b8e669a52f147a954b",
+      "committerDate": "2026-08-18T17:16:10+08:00"
+    },
+    {
+      "ref": "refs/pull/30/head",
+      "commit": "a2e9234588531a8a851e79fb522fd5e58abfead7",
+      "committerDate": "2026-08-19T11:59:52+08:00"
+    },
+    {
+      "ref": "refs/pull/31/head",
+      "commit": "7ae61637b948004a768cbe822d5dcb000fbfaf22",
+      "committerDate": "2026-08-19T17:23:54+08:00"
+    },
+    {
+      "ref": "refs/pull/32/head",
+      "commit": "3b36a0cde87440c2d1d6d620c16f537d47051c46",
+      "committerDate": "2026-08-26T20:39:22+08:00"
+    },
+    {
+      "ref": "refs/pull/33/head",
+      "commit": "83c00e8f0abe822cdd013f11f504fa81c9a9afb5",
+      "committerDate": "2026-08-26T23:23:25+08:00"
+    },
+    {
+      "ref": "refs/pull/34/head",
+      "commit": "378ea9861c08a8ef3ab003077ecd0a8e13f8aef3",
+      "committerDate": "2026-09-01T18:07:28+08:00"
+    },
+    {
+      "ref": "refs/pull/35/head",
+      "commit": "bb7faac1a6a8e76a065d61cf3df3c806d1408e5d",
+      "committerDate": "2026-09-10T19:08:53+08:00"
+    },
+    {
+      "ref": "refs/pull/36/head",
+      "commit": "795b01fbfd4b6bb310bbdc30d7eb8bd08f41563a",
+      "committerDate": "2026-10-10T18:28:49+08:00"
+    },
+    {
+      "ref": "refs/pull/37/head",
+      "commit": "958faca40e9ff85fef340eeb6f6b60d08bf5b8f7",
+      "committerDate": "2026-10-10T18:51:01+08:00"
+    },
+    {
+      "ref": "refs/pull/38/head",
+      "commit": "9fbe84a8e0817da16e58a5cd2fd9bc7b5f29c7f0",
+      "committerDate": "2026-10-12T09:51:37+08:00"
+    },
+    {
+      "ref": "refs/pull/39/head",
+      "commit": "c6b6f6c690d718a10aba973be1d0dcf5293fa3e4",
+      "committerDate": "2026-10-12T14:24:44+08:00"
+    },
+    {
+      "ref": "refs/pull/40/head",
+      "commit": "8f3f629bc960cb6bb90ce116a903b630e5d291b5",
+      "committerDate": "2026-10-16T19:17:04+08:00"
+    },
+    {
+      "ref": "refs/pull/41/head",
+      "commit": "4307ef6ae6cd3ff5c2017e5284c209cec1405e70",
+      "committerDate": "2026-10-29T17:20:35+08:00"
+    }
+  ],
+  "pullHeadDates": {
+    "earliest": "2026-06-04T19:48:16+08:00",
+    "latest": "2026-10-29T17:20:35+08:00"
+  },
+  "objectSearch": {
+    "initialUnreachableCommits": 9,
+    "afterFetchingThreeMissingAdvertisedPullHeads": 12,
+    "matchingBlobInUnreachableTrees": [],
+    "fsckExit": 0,
+    "diagnosticLines": 0,
+    "createdBranches": 0,
+    "pullFetchMode": "--no-write-fetch-head --no-tags; no destination ref, no merge/rebase/cherry-pick"
+  },
+  "historicalRecord": {
+    "file": "/Users/leozhang/.codex/sessions/2026/10/30/rollout-2026-10-30T16-51-28-01a180a3-5141-76b2-9d57-866974d948f4_01a18c01-c5ff-7f23-8e90-8476b6fcccb0.jsonl",
+    "lines": [
+      1813,
+      1814
+    ],
+    "observedEventAt": "2026-11-02T02:39:38.703Z",
+    "meaning": "Later tool output referencing the deployment tag; not the original branch creation/commit record. Raw session content is not copied."
+  },
+  "ciEvidence": {
+    "githubActionsApi": "UNAVAILABLE_AUTH_REQUIRED",
+    "attemptedHead": "5cb2d2de83e88f43d341ea39cbe9c177e0060302",
+    "ghExit": 4,
+    "buildboxAlias": "raytone-uat-sh-buildbox",
+    "buildboxResult": "UNAVAILABLE_DNS_RESOLUTION",
+    "sshExit": 255,
+    "noLoginOrPrivilegeChange": true,
+    "inference": "No conclusion that a CI run or build did not exist."
+  },
+  "gitopsEvidence": {
+    "originalDesiredImageCommit": "82f1c661350dc85373075a00253ac9b5b768c9f6",
+    "originalDesiredImageTag": "uat-5cb2d2d-20261030-1836",
+    "originalDesiredCommitAt": "2026-10-30T18:42:52+08:00",
+    "freshMain": "4d0a498fcb94d1088af138b908f42deb01c8ea24",
+    "featureBase": "88bab768a99a868024ece373f29dbe43a4767676",
+    "billingChangesFromBase": [
+      "nprod-aws-beijing/codesphere-ops-billing-api/values.yaml:image.tag"
+    ],
+    "oldDesiredNprodImage": "nprod-4a028a4-20261103-1625",
+    "newDesiredNprodImage": "nprod-8c19388-20261104-1337",
+    "mainNprodMigrationEntry": "direct npx prisma migrate deploy",
+    "limitation": "GitOps desired configuration does not prove a completed build, image digest, rollout or original functional source."
+  },
+  "readOnlyDatabaseEvidence": [
+    {
+      "environment": "nprod-beijing",
+      "capturedAt": "2026-11-04T06:27:49.242Z",
+      "target": {
+        "database": "ruidong_billing_v2",
+        "role": "ruidong_billing_user",
+        "version": "180003",
+        "read_only": "on",
+        "isolation": "repeatable read"
+      },
+      "history": [
+        {
+          "migration_name": "20261030000100_billing_usage_ingress",
+          "checksum": "750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408",
+          "started_at": "2026-10-30T10:41:34.061Z",
+          "finished_at": "2026-10-30T10:41:34.130Z",
+          "rolled_back_at": null
+        }
+      ]
+    },
+    {
+      "environment": "uat-shanghai",
+      "capturedAt": "2026-11-04T06:27:47.864Z",
+      "target": {
+        "database": "ruidong_billing",
+        "role": "ruidong_billing_user",
+        "version": "160013",
+        "read_only": "on",
+        "isolation": "repeatable read"
+      },
+      "history": [
+        {
+          "migration_name": "20261030000100_billing_usage_ingress",
+          "checksum": "750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408",
+          "started_at": "2026-10-30T10:46:33.090Z",
+          "finished_at": "2026-10-30T10:46:33.127Z",
+          "rolled_back_at": null
+        }
+      ]
+    }
+  ],
+  "candidateChecks": [
+    {
+      "profile": "nprod-beijing",
+      "file": "docs/migration-delivery/candidates/nprod-beijing.json",
+      "rawFileSha256": "4c3badae241d4d8f5bf64af8b6bb9d11e7495045573f9d4d559c98826563d08e",
+      "status": "candidate",
+      "artifactSha256": "1cf0d384cbcc48cdd9737c4e9647e287bb544d7f31922cb84dad2eab0a68fb2b",
+      "recipeSha256": "9b8fa8be05157b89d3905788f358f11077934006f2d11946c30792ba001d97c8",
+      "pendingCount": 10,
+      "reviewReference": "",
+      "windowReference": "",
+      "expectedPostFunctions": null,
+      "sourceGuard": "DELIVERY_ARCHIVE_PROVENANCE_UNVERIFIED"
+    },
+    {
+      "profile": "uat-shanghai",
+      "file": "docs/migration-delivery/candidates/uat-shanghai.json",
+      "rawFileSha256": "ab6b9f3d51e722106c73b4695ff54ae26c804724025455f14b73af5e3bd126c6",
+      "status": "candidate",
+      "artifactSha256": "b23aa9f5bd0f59ce35a7fb1cce0a5ecac2b2313f59d94baf4fc73a6d5b999826",
+      "recipeSha256": "3a6f068dc566d7aa2a5a451619ca44e9cbbdffacfb3396c22a27d7d4f15e95eb",
+      "pendingCount": 10,
+      "reviewReference": "",
+      "windowReference": "",
+      "expectedPostFunctions": null,
+      "sourceGuard": "DELIVERY_ARCHIVE_PROVENANCE_UNVERIFIED"
+    }
+  ],
+  "archiveIntegrity": {
+    "versions": 22,
+    "result": "PASS",
+    "deliveryEligibility": "BLOCKED",
+    "blockedArchives": [
+      "20261030000100_billing_usage_ingress"
+    ]
+  },
+  "catalogUnchangedFromBaseline": true,
+  "notRunThisRound": [
+    "environment migration/resolve/GRANT/data repair",
+    "local database migration or PG16/PG18 financial matrix",
+    "Billing API full Jest suite",
+    "Finance Maven Wrapper",
+    "image build/push",
+    "SNAP/real refund/instance switch"
+  ],
+  "requiredMaintainerEvidence": [
+    "Original functional repository objects/ref or Git bundle, parent chain and branch creation/promotion evidence, with exact SQL path/bytes.",
+    "Original CI/build receipt identifying source SHA/ref and immutable artifact, without credentials.",
+    "If no qualifying source exists, keep blocked; any historical-source governance change needs separate explicit authorization."
+  ],
+  "gitSearchSnapshot": {
+    "shallowRepository": false,
+    "remotes": [
+      "origin"
+    ],
+    "refCount": 335,
+    "selectedRefTips": {
+      "refs/remotes/origin/codex/refund-unused-balance": "0f9f00d20362e5650b9fbf4900d7fe7988ac5869",
+      "refs/remotes/origin/test": "8c19388674b5d78200d789d10060c1ef5c225dec",
+      "refs/remotes/origin/uat": "dc81f364d80fdd3d7d3eeb69f87ceacc2f17d625",
+      "refs/remotes/origin/feature/enterprise-account-refactoring-v3": "238e1699d0eee5aca054a94e99966125a46efc71"
+    },
+    "blobSearchMethod": "git log --all --reflog <40 advertised pull-head revisions> --find-object=<gitBlobSha1> --raw --no-abbrev; plus recursive full-tree scan of all unreachable commits",
+    "limitation": "Git snapshots and current ref containment do not prove the name of the branch on which a historical commit was created. Missing external CI/build/original workstation records remain unverified."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "task": "BUG-REFUND-01",
+  "date": "2026-11-04",
+  "scope": "Local test runner P2 and documentation navigation P3 only; no database, migration, environment or real-channel execution",
+  "inputHeads": {
+    "Billing": "b630caa43e773f6ae81e5afd01a8472b96964e8e",
+    "Finance": "fe5ef525da1c924b085e816238d94c1f6cd04165",
+    "GitOps": "6b1a455ceee911069cd6c0b58f0fbf4762a0f0fa"
+  },
+  "nodeVersion": "v24.22.1",
+  "processRegression": {
+    "before": {
+      "passed": 4,
+      "failed": 9
+    },
+    "after": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    },
+    "realChildCases": [
+      "exit 0",
+      "exit 1",
+      "exit 7",
+      "SIGTERM",
+      "SIGKILL",
+      "ENOENT"
+    ],
+    "remainingCases": "Controlled spawn-result shapes and thrown start; runner source and filesystem cleanup execute in VM"
+  },
+  "externalDeliveryJest": {
+    "passed": 44,
+    "failed": 0,
+    "skipped": 0
+  },
+  "billingScopeAndPreflight": {
+    "passed": 29,
+    "failed": 0,
+    "skipped": 0
+  },
+  "runbookLocalLinks": 4,
+  "runtimeBundleSha256": "4331b4fac8006d8e6589c21cd3f0c1f750c411f7cad4688af17cc82cbd586a35",
+  "runtimeBundleUnchanged": true,
+  "notRerun": [
+    "Billing full suite",
+    "PG16/18 matrices",
+    "refund upgrade",
+    "Finance Wrapper clean verify",
+    "same-database report exchange",
+    "Helm charts"
+  ],
+  "logSha256": {
+    "/tmp/refund-runner-process-before.log": "b7dd17a27234b5434551f7ed68f2711c2204cd2900cfcdc156cfad01f0dcadb5",
+    "/tmp/refund-runner-process-after.log": "342a646c85a8958b5b3d43e183f413635edb11a26af8d74f38e372df1bc81808",
+    "/tmp/refund-runner-delivery-unit.log": "ba562654c255952575e94525377e3eb1d43305d50979e8c9f9e29b0b1a4a5720",
+    "/tmp/refund-runner-billing-scope.log": "6ca9405b63944a4788d84c54a60199288ee2eea7c2d0da9a5f9fe8c805b4423f",
+    "/tmp/refund-runner-static-review.log": "acb3f0decf20e4019478c1bf01f8f6679a085b3687ccbc7c76a15ab823205a3a"
+  }
+}

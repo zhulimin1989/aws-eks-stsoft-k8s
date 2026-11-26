@@ -1,0 +1,310 @@
+[
+  {
+    "name": "20260807000126_gateway_terminal_proof_incremental",
+    "sha256": "9a63480c8fbd3c1492306459f99cc7f1541acc0de203b31e8e2ff26338f54253",
+    "source": {
+      "commit": "26246ba6329dbb18936d637b614f91aa47e1ccf9",
+      "path": "apps/api/prisma/migrations/20260807000126_gateway_terminal_proof_incremental/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20260910000100_gateway_usage_unreserved_queue",
+    "sha256": "1520e75ea727b29b36ad4ccc126a25b454684f1327ba15508428b45d3776d516",
+    "source": {
+      "commit": "3220200527b9bd0c3a61a917f962869cfa8a45d9",
+      "path": "apps/api/prisma/migrations/20260910000100_gateway_usage_unreserved_queue/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20260916000100_psa_invoice_submission",
+    "sha256": "ecc6bc15cbbb3be0f2395d1947c802c38646e2d267f7f7f0c2ebff56e4e1d38d",
+    "source": {
+      "commit": "60f15aa8260b210e2b596328e962349190039614",
+      "path": "apps/api/prisma/migrations/20260916000100_psa_invoice_submission/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20260921000100_balance_debt_settlement_pending",
+    "sha256": "c4abd09e951cceb06d79ad17f2af7ef67c070285265396f5fcde1b4bf505616c",
+    "source": {
+      "commit": "b5a57a7c8d3ff5daf5f8aa6ab4b7713c19a62ca5",
+      "path": "apps/api/prisma/migrations/20260921000100_balance_debt_settlement_pending/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/alerting-excludes",
+      "tip": "6edfa4e5efbcd58c9f51c4fc8452821393b83f50"
+    }
+  },
+  {
+    "name": "20260924000200_enterprise_credit_incomplete_open_idx",
+    "sha256": "7d8952842fa21be157c46e1819b26a05a0ecc5a0e23a011379864fdea3665ef3",
+    "source": {
+      "commit": "e23344fe564480eb6c61ad2599be821f2708e083",
+      "path": "apps/api/prisma/migrations/20260924000200_enterprise_credit_incomplete_open_idx/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20260924000300_token_usage_tenant_created_idx",
+    "sha256": "dc1ddf354fba3d449a80cba497b6af6f7b6b0e2687b1e30e3fc44a0542a8def8",
+    "source": {
+      "commit": "e23344fe564480eb6c61ad2599be821f2708e083",
+      "path": "apps/api/prisma/migrations/20260924000300_token_usage_tenant_created_idx/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20260928000100_enterprise_v2_summary_tokens_funding_snapshot",
+    "sha256": "eaf612491a9bfc45b819f1a6212667515997ecb202a47e19946995e0b6d7cffd",
+    "source": {
+      "commit": "e23344fe564480eb6c61ad2599be821f2708e083",
+      "path": "apps/api/prisma/migrations/20260928000100_enterprise_v2_summary_tokens_funding_snapshot/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20260928000200_enterprise_bill_summary_token_bigint",
+    "sha256": "3e8a35eacd8f6dec2a4f03e9b1a9cff505ef43ad985232fbd5642c6531453767",
+    "source": {
+      "commit": "e23344fe564480eb6c61ad2599be821f2708e083",
+      "path": "apps/api/prisma/migrations/20260928000200_enterprise_bill_summary_token_bigint/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/admin-enterprise-account-refactoring",
+      "tip": "551d94c7a03759eb5eabd0233357bd039869b259"
+    }
+  },
+  {
+    "name": "20261027002100_voucher_bonus_outside_cash",
+    "sha256": "e613e698c5ded0d765ebe17b4e3b4cad8918e57cb28add0c8e1fda173bb3fffe",
+    "source": {
+      "commit": "a0a1ae9e29ba558835fc934e87b470497d3ee622",
+      "path": "apps/api/prisma/migrations/20261027002100_voucher_bonus_outside_cash/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/codex/finance-report-realtime-read-replica",
+      "tip": "00a78eb8e1685128f23288d1a1ffbce9ae267ea4"
+    }
+  },
+  {
+    "name": "20261027002200_enterprise_gross_ledger_followups",
+    "sha256": "a9813df2145986246abbf9948abf509ad226f6313bf983e07da2910ded4b8ca6",
+    "source": {
+      "commit": "a0a1ae9e29ba558835fc934e87b470497d3ee622",
+      "path": "apps/api/prisma/migrations/20261027002200_enterprise_gross_ledger_followups/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/codex/finance-report-realtime-read-replica",
+      "tip": "00a78eb8e1685128f23288d1a1ffbce9ae267ea4"
+    }
+  },
+  {
+    "name": "20261028000100_balance_grant_late_expiry_adjustments",
+    "sha256": "d177a84a08b174e974aee9edbfa9407e36f1f04a8d643d4e0a1ca1bef18b4971",
+    "source": {
+      "commit": "132810e1c638df86d5971889381084d1a45c5219",
+      "path": "apps/api/prisma/migrations/20261028000100_balance_grant_late_expiry_adjustments/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/codex/finance-report-realtime-read-replica",
+      "tip": "00a78eb8e1685128f23288d1a1ffbce9ae267ea4"
+    }
+  },
+  {
+    "name": "20261028000100_validate_gross_ledger_constraints",
+    "sha256": "2fc4fe96a1817ac344912c326d883064018cf76b9197249b1984a883535671c8",
+    "source": {
+      "commit": "93b990ce1e51a9253a7d72b02b3dba88d5151efd",
+      "path": "apps/api/prisma/migrations/20261028000100_validate_gross_ledger_constraints/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/codex/finance-report-realtime-read-replica",
+      "tip": "00a78eb8e1685128f23288d1a1ffbce9ae267ea4"
+    }
+  },
+  {
+    "name": "20261028000200_settled_credit_may_clear_due",
+    "sha256": "f00f923da28994eab0ec7f1f1ec3525c0b85735ddbd0893736d15138f5114738",
+    "source": {
+      "commit": "f4f47aef9ed709a4c0e5bd962b055c57b6a00aae",
+      "path": "apps/api/prisma/migrations/20261028000200_settled_credit_may_clear_due/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  },
+  {
+    "name": "20261029000100_finance_balance_allocations_product_created_index",
+    "sha256": "a2a55ad8c41577f0c176dd38e477e67c660cbfaa04ccdbcfc5bc98d81908392d",
+    "source": {
+      "commit": "db5934b2bb2033ec228f0cebe5a87cad997cdfcb",
+      "path": "apps/api/prisma/migrations/20261029000100_finance_balance_allocations_product_created_index/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/codex/finance-report-realtime-read-replica",
+      "tip": "00a78eb8e1685128f23288d1a1ffbce9ae267ea4"
+    }
+  },
+  {
+    "name": "20261029000200_finance_balance_transactions_product_created_index",
+    "sha256": "931c33bae670f8e3755bab460fa82945780d80902f105d1fc3bd4b50acc872be",
+    "source": {
+      "commit": "db5934b2bb2033ec228f0cebe5a87cad997cdfcb",
+      "path": "apps/api/prisma/migrations/20261029000200_finance_balance_transactions_product_created_index/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/codex/finance-report-realtime-read-replica",
+      "tip": "00a78eb8e1685128f23288d1a1ffbce9ae267ea4"
+    }
+  },
+  {
+    "name": "20261029000300_gross_ledger_replay_and_wallet_path",
+    "sha256": "3013520e0ecaef96d7588d0f3192383b7e01b684c4b0e53e7c8a39c3134f2c3f",
+    "source": {
+      "commit": "721b0c52c83dca817af242940be53f221d5a56ba",
+      "path": "apps/api/prisma/migrations/20261029000300_gross_ledger_replay_and_wallet_path/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  },
+  {
+    "name": "20261030000100_billing_usage_ingress",
+    "sha256": "750c6f63bb34efdaa711c435bbf71184aca3be018c80c13030d174b53e192408",
+    "source": {
+      "commit": "5cb2d2de83e88f43d341ea39cbe9c177e0060302",
+      "path": "apps/api/prisma/migrations/20261030000100_billing_usage_ingress/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-applied-history",
+      "evidenceSha256": "ab7661711560fe636bdd49aee65c2a4eecd1cb20eb27bd53b079b5e2e6d45294",
+      "note": "Exact already-applied bytes for named target histories only; original functional lineage remains unproven. No pending execution or environment plan approval."
+    }
+  },
+  {
+    "name": "20261101000100_enterprise_gateway_reservation_voucher_leg",
+    "sha256": "ccb6a184ac2da1b122fc90898d23c5227d628efd8bf9a0021621b36a84db4774",
+    "source": {
+      "commit": "a9a434f117e910cf09ce0e6f3de42b09683d2b42",
+      "path": "apps/api/prisma/migrations/20261101000100_enterprise_gateway_reservation_voucher_leg/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  },
+  {
+    "name": "20261101000200_enterprise_voucher_grant_expiry_cash_leg",
+    "sha256": "1e6e850d0d99136b1a6434faf479cb38d4efc47f1336bd7c1d4459079b3c756a",
+    "source": {
+      "commit": "a9a434f117e910cf09ce0e6f3de42b09683d2b42",
+      "path": "apps/api/prisma/migrations/20261101000200_enterprise_voucher_grant_expiry_cash_leg/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  },
+  {
+    "name": "20261103000300_voucher_expiry_cash_leg_restore",
+    "sha256": "8227ed46c1abc17a6111f1aea0915e76fc1d22736f5357da847dcce7392f2523",
+    "source": {
+      "commit": "347fc805fea58cc1e60f93408b4b4c44e6618333",
+      "path": "apps/api/prisma/migrations/20261103000300_voucher_expiry_cash_leg_restore/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  },
+  {
+    "name": "20261027002100_voucher_bonus_outside_cash",
+    "sha256": "03a7ed3ee07fb0d69cde43e74c06aadec20343680d6e88f95ccc5b5e106e6435",
+    "source": {
+      "commit": "82fe4f740e8c35554ed7a091fe1ca488956bf3e0",
+      "path": "apps/api/prisma/migrations/20261027002100_voucher_bonus_outside_cash/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  },
+  {
+    "name": "20261027002100_voucher_bonus_outside_cash",
+    "sha256": "6021b8a437a46ed75f6889eeadcb0403e7f741c1194ab6b9ec2e028f4e491fd6",
+    "source": {
+      "commit": "a5aa543afbb76797c79f7cf3c51847cf9c50d197",
+      "path": "apps/api/prisma/migrations/20261027002100_voucher_bonus_outside_cash/migration.sql",
+      "purpose": "applied-history-only"
+    },
+    "provenance": {
+      "status": "verified-functional-lineage",
+      "ref": "refs/remotes/origin/feature/enterprise-account-refactoring-v3",
+      "tip": "0b0888c47c5043085c8004602ac975419ffa7e46"
+    }
+  }
+]

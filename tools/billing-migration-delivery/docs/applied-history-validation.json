@@ -1,0 +1,220 @@
+{
+  "task": "BUG-REFUND-01",
+  "scope": "Local isolated verification only; no environment migration or fresh database snapshot",
+  "inputHeads": {
+    "Billing": "1ce9895121fb7c092d1a2ba95571aea13d8206a9",
+    "Finance": "45b4d78df66139095d5098d793b7a9e7646f07d1",
+    "GitOps": "df4f39718bf741989755ef67111a32e0a6a0b585"
+  },
+  "archiveEvidenceSha256": "ab7661711560fe636bdd49aee65c2a4eecd1cb20eb27bd53b079b5e2e6d45294",
+  "originalSqlSchemaRolloutUnchanged": true,
+  "oldAuditJsonUnchanged": true,
+  "billingUnit": {
+    "passed": 4809,
+    "skipped": 273
+  },
+  "policyChecks": 63,
+  "financeWrapper": {
+    "unit": {
+      "tests": 871,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "integration": {
+      "tests": 287,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "helm": {
+    "status": "PASS",
+    "charts": 5,
+    "renderCases": 50,
+    "environmentWrites": 0
+  },
+  "isolatedHistoryCases": [
+    {
+      "historicalPublicScopes": 6,
+      "pages": 26,
+      "clockReads": 32
+    },
+    {
+      "profile": "nprod-beijing",
+      "includesIngress": true,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 26,
+      "hit": true,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "1cf0d384cbcc48cdd9737c4e9647e287bb544d7f31922cb84dad2eab0a68fb2b",
+      "allFunctions": true
+    },
+    {
+      "profile": "nprod-beijing",
+      "strictReentryRejected": true,
+      "preservedFunctions": 213
+    },
+    {
+      "profile": "nprod-beijing",
+      "includesIngress": true,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 26,
+      "hit": false,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "1cf0d384cbcc48cdd9737c4e9647e287bb544d7f31922cb84dad2eab0a68fb2b",
+      "allFunctions": true
+    },
+    {
+      "profile": "uat-shanghai",
+      "strictReentryRejected": true,
+      "preservedFunctions": 213
+    },
+    {
+      "profile": "uat-shanghai",
+      "includesIngress": true,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 26,
+      "hit": false,
+      "image": "postgres:16.13",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "b23aa9f5bd0f59ce35a7fb1cce0a5ecac2b2313f59d94baf4fc73a6d5b999826",
+      "allFunctions": true
+    },
+    {
+      "profile": "local-voucher-locked",
+      "strictReentryRejected": true,
+      "preservedFunctions": 210
+    },
+    {
+      "profile": "local-voucher-locked",
+      "includesIngress": false,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 14,
+      "hit": false,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "6ce0c47e864e8a6c819af5237e767d08a3c903b717e782eb33ae1a0eb673f16a",
+      "allFunctions": true
+    },
+    {
+      "profile": "local-voucher-expiry",
+      "strictReentryRejected": true,
+      "preservedFunctions": 210
+    },
+    {
+      "profile": "local-voucher-expiry",
+      "includesIngress": false,
+      "environmentRehearsal": false,
+      "strictEntry": true,
+      "prePrismaRejections": 14,
+      "hit": false,
+      "image": "postgres:18.3",
+      "status": "PASS",
+      "applied": 10,
+      "recoveryPending": 9,
+      "artifactSha256": "d840464af8f9971dbaf551c5116cfc9cd4194a83b95b787bf31de7ba8a41aed6",
+      "allFunctions": true
+    }
+  ],
+  "financialMatrices": [
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-nprod-beijing-miss-financial-matrix.log",
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-uat-shanghai-miss-financial-matrix.log"
+  ],
+  "refundRegression": {
+    "baselineRef": "8c19388674b5d78200d789d10060c1ef5c225dec",
+    "upgradeTests": 40,
+    "preMigrationFixture": 1,
+    "publicExchange": 1,
+    "fullFinancialMatrix": 103,
+    "sourceLogs": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/tmp.w3sDFkEom3"
+  },
+  "firstFailure": {
+    "probeRef": "3d9e7f62137cfadeb5367ae25a9d3528dfda4bb5",
+    "matrixPassed": 102,
+    "matrixFailed": 1,
+    "cause": "New upstream 20261104000200_balance_grant_debt_settlement_exempt rejects linked-grant repair CREATE proof; unchanged business repair and test files",
+    "gate": "Independent release blocker; not fixed or waived in this task"
+  },
+  "logSha256": {
+    "/tmp/refund-applied-history-full-final.log": "4ba7d1919fe90be8d2c85ba99ff96b04997918e5287235a3018b9c982fbbf1d8",
+    "/tmp/refund-applied-history-full-first.log": "10bcf82497bbbb833ca239c52cfc3337dd5b3683c970551efdf07a0f1cfe50a4",
+    "/tmp/refund-applied-history-all-unit.log": "8a0b73322aa6165ceea3c643b5caeafcf015f61cc8a926c0843ecab191d036d4",
+    "/tmp/refund-applied-history-policy-final.log": "4b3675c3128539e286492ef977562a81b2bb51dcd76005f9b0ae84a6b10c061f",
+    "/tmp/refund-applied-history-helm.log": "1ceaaf026a80e0300d19b63dbca3a01fa0ee8471e235d9fb1d40dee9788d9f44",
+    "/tmp/refund-applied-history-root-typecheck.log": "2e36955e48c4dc1173dc0216f007d8453d07d0d1f14b5a02edff9dc43c97681e",
+    "/tmp/refund-applied-history-root-build.log": "8eee5b353cc8f4d8aac77f653c0801f434ddfd1944147dabb21ab81e11cd5ab1",
+    "/tmp/refund-applied-history-root-openapi.log": "ccfe8c812707ea3fcade35c97b4308f0c0a8a59d7307a19d5648da3edbbb9ad0",
+    "/tmp/refund-applied-history-root-publisher.log": "920b95124795ddbefb8d5b588706545c7cf8e02618015af06ad10e655f385622",
+    "/tmp/refund-applied-history-root-freeze.log": "5328b3dfdc0a7c65c2a162a9f11f775bfdda6ac2fc8985f12b8fc5192945d46e",
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-nprod-beijing-miss-financial-matrix.log": "5f9c43df7df76b328f6c8f1d082c68a57d1ab56b915ca0fe3435ba696f3fcf28",
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-uat-shanghai-miss-financial-matrix.log": "9d3ac3f3add6bda84e1a9153eaaa93fb11d7821ad9b072fe9698418f4a06c9e7",
+    "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/tmp.w3sDFkEom3/finance.log": "18ee46a76fc20d079e6835d59cf90d94265275411376b5f71e68e512bae5c0ab"
+  },
+  "candidates": [
+    {
+      "profile": "nprod-beijing",
+      "status": "candidate",
+      "rawSha256": "a6ef200c125e6237fbb8cf42637f6c130050fce50c3c108b2777b154f1365372",
+      "artifactSha256": "1cf0d384cbcc48cdd9737c4e9647e287bb544d7f31922cb84dad2eab0a68fb2b",
+      "recipeSha256": "d16d501992e6adbadf0fbce377fc5b0ea8a7c09cbc50099a64aadcec1981ce21",
+      "pendingCount": 10,
+      "postProofPresent": false
+    },
+    {
+      "profile": "uat-shanghai",
+      "status": "candidate",
+      "rawSha256": "067e5fa451dc5d052f988db1e0c0c72163b0e3aba3ca62752bfb949c8f208afa",
+      "artifactSha256": "b23aa9f5bd0f59ce35a7fb1cce0a5ecac2b2313f59d94baf4fc73a6d5b999826",
+      "recipeSha256": "9f4c2616bd79a40e62113830df140c665c21bfa439085283f604982c236b9645",
+      "pendingCount": 10,
+      "postProofPresent": false
+    }
+  ],
+  "allFunctionProofs": [
+    {
+      "actualFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-local-voucher-expiry-miss-actual-functions.json",
+      "referenceFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-local-voucher-expiry-miss-reference-functions.json",
+      "functions": 210,
+      "sha256": "e073825c8abbfbe4409228a9cc771bb596fc0aa8e6c7e736ad02d9bbb9d1c6d5"
+    },
+    {
+      "actualFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-local-voucher-locked-miss-actual-functions.json",
+      "referenceFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-local-voucher-locked-miss-reference-functions.json",
+      "functions": 210,
+      "sha256": "e073825c8abbfbe4409228a9cc771bb596fc0aa8e6c7e736ad02d9bbb9d1c6d5"
+    },
+    {
+      "actualFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-nprod-beijing-hit-actual-functions.json",
+      "referenceFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-nprod-beijing-hit-reference-functions.json",
+      "functions": 213,
+      "sha256": "3039a28e303c4d0cfbd1d9a1532b75f655ed99300d04c1527190cf03d14598fc"
+    },
+    {
+      "actualFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-nprod-beijing-miss-actual-functions.json",
+      "referenceFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-nprod-beijing-miss-reference-functions.json",
+      "functions": 213,
+      "sha256": "3039a28e303c4d0cfbd1d9a1532b75f655ed99300d04c1527190cf03d14598fc"
+    },
+    {
+      "actualFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-uat-shanghai-miss-actual-functions.json",
+      "referenceFile": "/var/folders/wx/75y1_zsd54d5_5c3t6d15v800000gn/T/billing-history-delivery-HCKQtM/billing-delivery-1793777094679-87975-uat-shanghai-miss-reference-functions.json",
+      "functions": 213,
+      "sha256": "3039a28e303c4d0cfbd1d9a1532b75f655ed99300d04c1527190cf03d14598fc"
+    }
+  ]
+}
